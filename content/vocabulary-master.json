@@ -40,6 +40,16 @@
     { "lessonId": "2026-11-26-r8n3c5m2v7q4", "term": "container", "translation": "kap" },
     { "lessonId": "2026-11-26-r8n3c5m2v7q4", "term": "invoice", "translation": "fatura" },
     { "lessonId": "2026-11-26-r8n3c5m2v7q4", "term": "budget", "translation": "bütçe" },
-    { "lessonId": "2026-11-26-r8n3c5m2v7q4", "term": "supplier", "translation": "tedarikçi" }
+    { "lessonId": "2026-11-26-r8n3c5m2v7q4", "term": "supplier", "translation": "tedarikçi" },
+    { "lessonId": "2026-11-29-k5r8m2v6c4n7", "term": "tentative", "translation": "tentative" },
+    { "lessonId": "2026-11-29-k5r8m2v6c4n7", "term": "reschedule", "translation": "reschedule" },
+    { "lessonId": "2026-11-29-k5r8m2v6c4n7", "term": "postpone", "translation": "postpone" },
+    { "lessonId": "2026-11-29-k5r8m2v6c4n7", "term": "arrange", "translation": "arrange" },
+    { "lessonId": "2026-11-29-k5r8m2v6c4n7", "term": "reminder", "translation": "reminder" },
+    { "lessonId": "2026-11-29-k5r8m2v6c4n7", "term": "priority", "translation": "priority" },
+    { "lessonId": "2026-11-29-k5r8m2v6c4n7", "term": "outcome", "translation": "outcome" },
+    { "lessonId": "2026-11-29-k5r8m2v6c4n7", "term": "alternative", "translation": "alternative" },
+    { "lessonId": "2026-11-29-k5r8m2v6c4n7", "term": "flexible", "translation": "flexible" },
+    { "lessonId": "2026-11-29-k5r8m2v6c4n7", "term": "commitment", "translation": "commitment" }
   ]
 }

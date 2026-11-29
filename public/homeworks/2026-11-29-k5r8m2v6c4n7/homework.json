@@ -1,0 +1,28 @@
+{
+  "id": "2026-11-29-k5r8m2v6c4n7",
+  "date": "2026-11-29",
+  "title": "Future Plans and Possible Changes",
+  "subtitle": "A practical revision pack for plans, arrangements, offers, and useful future messages.",
+  "policyVersion": "aysenur-english-only-dialogue-revision@2",
+  "templateContractVersion": "aysenur-three-day-dialogue-practice@2",
+  "assessmentPolicyVersion": "aysenur-no-final-quiz@2",
+  "days": [
+    { "id": "day-1", "shortTitle": "Decide and plan", "title": "Day 1 — Make clear future plans", "intro": "Use will, shall, and going to in helpful messages.", "activities": [
+      { "id": "notes", "kind": "lesson-notes", "title": "Future messages", "instructions": "Read the examples and make one sentence about a plan you have.", "content": "I will send the invite. Shall I help? I am going to prepare the slides tonight." },
+      { "id": "grammar", "kind": "grammar", "title": "Decide and offer help", "instructions": "Choose the reply that fits the situation.", "content": "Use will for a decision now, shall for an offer or suggestion, and going to for an existing intention.", "questions": [ { "id": "d1g1", "prompt": "A colleague needs the client’s number. What do you say?", "options": ["I will send it now.", "I am going send it now.", "I might sending it now."], "answer": 0 }, { "id": "d1g2", "prompt": "You already decided to practise tonight. Which message fits?", "options": ["I am going to practise tonight.", "I will practising tonight.", "I may to practise tonight."], "answer": 0 } ] },
+      { "id": "vocabulary", "kind": "vocabulary", "title": "Useful words", "instructions": "Read each word and example.", "content": "tentative, reschedule, postpone, arrange, reminder" },
+      { "id": "dialogue", "kind": "dialogue", "title": "An immediate reply", "instructions": "Read both roles and change the task in brackets.", "dialogue": [ { "speaker": "Mina", "text": "Can you send the client the [meeting link]?" }, { "speaker": "Sam", "text": "Yes. I will send it now." }, { "speaker": "Mina", "text": "Shall I send a reminder too?" }, { "speaker": "Sam", "text": "Yes, please. That will help." } ], "patterns": ["Can you send…?", "I will send it now.", "Shall I…?", "Yes, please."] }
+    ] },
+    { "id": "day-2", "shortTitle": "Arrange and adapt", "title": "Day 2 — Talk about fixed plans and possibilities", "intro": "Use present continuous, may, and might when plans are clear or can change.", "activities": [
+      { "id": "daily", "kind": "daily-use", "title": "Arrange a client call", "instructions": "Read the plan aloud, then make the details your own.", "content": "We are meeting the client at ten. She may need more time, so we will keep the afternoon flexible." },
+      { "id": "reading", "kind": "reading", "title": "A presentation plan", "instructions": "Read the messages and choose the detail that answers each question.", "content": "The client meeting is in the calendar for Thursday at ten. The client might move it, so Friday is the team’s alternative time.", "questions": [ { "id": "d2r1", "prompt": "Why is Friday useful to the team?", "options": ["It is an alternative if Thursday changes.", "It is the date in the calendar.", "It is the deadline for the report."], "answer": 0 }, { "id": "d2r2", "prompt": "Which plan is already arranged?", "options": ["The Thursday meeting at ten", "The possible Friday meeting", "The budget section"], "answer": 0 } ] },
+      { "id": "listening", "kind": "listening", "title": "Changing a meeting time", "instructions": "Listen to the external workplace conversation, then answer the questions on the platform.", "content": "Listen for the original time, the new time, and who will share the update." },
+      { "id": "arrangement-dialogue", "kind": "dialogue", "title": "A possible change", "instructions": "Practise both roles.", "dialogue": [ { "speaker": "Elif", "text": "Are we meeting the supplier on Friday?" }, { "speaker": "Guide", "text": "Yes, we are meeting at ten." }, { "speaker": "Elif", "text": "What if she is busy then?" }, { "speaker": "Guide", "text": "We may need an alternative time." } ], "patterns": ["Are we meeting…?", "We are meeting at…", "What if…?", "We may need…"] }
+    ] },
+    { "id": "day-3", "shortTitle": "Put it to use", "title": "Day 3 — Write and say a useful plan", "intro": "Use future forms in a real workplace situation.", "activities": [
+      { "id": "writing", "kind": "writing", "title": "Arrange or change a meeting", "instructions": "Write 5–7 sentences for a colleague. Say what is arranged, what you are going to prepare, what may change, and what you will do. This written work is for review.", "content": "Useful starters: I will… We are meeting… I am going to… It may… because… so…" },
+      { "id": "speaking", "kind": "speaking", "title": "Explain the next steps", "instructions": "Say four short sentences aloud. Include one decision, one arrangement, one intention, and one possibility." },
+      { "id": "final-dialogue", "kind": "dialogue", "title": "Before the meeting", "instructions": "Read both roles, then make the details your own.", "dialogue": [ { "speaker": "Lara", "text": "Are we meeting the client at ten?" }, { "speaker": "Emre", "text": "Yes, but she may need more time." }, { "speaker": "Lara", "text": "What will we do if she is busy?" }, { "speaker": "Emre", "text": "We will arrange an alternative time." } ], "patterns": ["Are we meeting…?", "She may…", "What will we do…?", "We will arrange…"] }
+    ] }
+  ]
+}

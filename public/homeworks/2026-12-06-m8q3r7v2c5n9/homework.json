@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-06-m8q3r7v2c5n9",
+  "date": "2026-12-06",
+  "title": "Clear Actions and Longer Sentences",
+  "subtitle": "A practical revision pack for adverbs, detail order, and useful expanded messages.",
+  "policyVersion": "aysenur-english-only-dialogue-revision@2",
+  "templateContractVersion": "aysenur-three-day-dialogue-practice@2",
+  "assessmentPolicyVersion": "aysenur-no-final-quiz@2",
+  "days": [
+    { "id": "day-1", "shortTitle": "Describe actions", "title": "Day 1 — Say how actions happen", "intro": "Use adjectives and adverbs in practical updates.", "activities": [
+      { "id": "notes", "kind": "lesson-notes", "title": "Clear actions", "instructions": "Read the examples and make one sentence about a task.", "content": "It was a clear plan. She explained the plan clearly. He gave a good presentation. He presented well." },
+      { "id": "grammar", "kind": "grammar", "title": "Describe actions naturally", "instructions": "Choose the reply that fits.", "content": "Use adjectives for nouns and adverbs for actions. Many adverbs end in -ly, but good becomes well.", "questions": [ { "id": "d1g1", "prompt": "How did the team check the report?", "options": ["Carefully", "Careful", "A careful"], "answer": 0 }, { "id": "d1g2", "prompt": "Which phrase describes the meeting notes?", "options": ["Clear notes", "Clearly notes", "Notes clearly"], "answer": 0 } ] },
+      { "id": "vocabulary", "kind": "vocabulary", "title": "Useful words", "instructions": "Read each word and example.", "content": "accurately, briefly, carefully, clearly, frequently" },
+      { "id": "dialogue", "kind": "dialogue", "title": "A clear update", "instructions": "Read both roles and change the task in brackets.", "dialogue": [ { "speaker": "Mina", "text": "Can you explain the [change] to the client?" }, { "speaker": "Sam", "text": "Yes, I will explain it clearly." }, { "speaker": "Mina", "text": "How should we check the numbers?" }, { "speaker": "Sam", "text": "We should check them carefully." } ], "patterns": ["Can you explain…?", "I will explain it clearly.", "How should we…?", "We should… carefully."] }
+    ] },
+    { "id": "day-2", "shortTitle": "Grow a sentence", "title": "Day 2 — Add useful details", "intro": "Build from a simple subject–verb–object sentence by adding how, where, when, and why.", "activities": [
+      { "id": "daily", "kind": "daily-use", "title": "Build a useful message", "instructions": "Read the sentence aloud, then add your own details.", "content": "The assistant sends the email carefully from the office every morning because the client needs an update." },
+      { "id": "reading", "kind": "reading", "title": "A client visit update", "instructions": "Read the update and choose the detail that answers each question.", "content": "Mina clearly explained the new process at the office. She immediately sent a summary after the visit, so the team could begin the next phase that afternoon.", "questions": [ { "id": "d2r1", "prompt": "How did Mina explain the process?", "options": ["Clearly", "Immediately", "Recently"], "answer": 0 }, { "id": "d2r2", "prompt": "Why did the team begin the next phase?", "options": ["Mina sent a summary after the visit.", "The old form took too long.", "The client changed the meeting."], "answer": 0 } ] },
+      { "id": "listening", "kind": "listening", "title": "A morning briefing", "instructions": "Listen to the external workplace briefing, then answer the questions on the platform.", "content": "Listen for clear instructions about parking and payment." },
+      { "id": "detail-dialogue", "kind": "dialogue", "title": "Planning a visit", "instructions": "Practise both roles.", "dialogue": [ { "speaker": "Elif", "text": "Where will we meet the client?" }, { "speaker": "Guide", "text": "We will meet her at the office at ten." }, { "speaker": "Elif", "text": "How should we review the agenda?" }, { "speaker": "Guide", "text": "We should carefully review it before the visit." } ], "patterns": ["Where will we…?", "At the office at…", "How should we…?", "Carefully… before…"] }
+    ] },
+    { "id": "day-3", "shortTitle": "Put it to use", "title": "Day 3 — Write and say longer messages", "intro": "Use adverbs and detail order in a practical work or daily-life update.", "activities": [
+      { "id": "writing", "kind": "writing", "title": "Write a clear update", "instructions": "Write 5–7 sentences about a task or plan. Start with a simple action, then add how, where, when, and why. This written work is for review.", "content": "Useful starters: I will… carefully… at the office… this afternoon… because…" },
+      { "id": "speaking", "kind": "speaking", "title": "Expand a simple idea", "instructions": "Say four short sentences aloud. Begin with subject–verb–object, then add a manner adverb, a place or time phrase, and a reason." },
+      { "id": "final-dialogue", "kind": "dialogue", "title": "Before sending the update", "instructions": "Read both roles, then make the details your own.", "dialogue": [ { "speaker": "Lara", "text": "How should we send the client update?" }, { "speaker": "Emre", "text": "We should send it clearly and politely." }, { "speaker": "Lara", "text": "When should we send it?" }, { "speaker": "Emre", "text": "We should send it from the office this afternoon." } ], "patterns": ["How should we…?", "Clearly and politely.", "When should we…?", "From… this afternoon."] }
+    ] }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-07-p4k8m2r6v9c3",
+  "date": "2026-12-07",
+  "title": "Questions and Clear Identifying Details",
+  "subtitle": "A practical revision pack for WH questions and defining who, which, and that clauses.",
+  "policyVersion": "aysenur-english-only-dialogue-revision@2",
+  "templateContractVersion": "aysenur-three-day-dialogue-practice@2",
+  "assessmentPolicyVersion": "aysenur-no-final-quiz@2",
+  "days": [
+    { "id": "day-1", "shortTitle": "Ask clearly", "title": "Day 1 — Ask for the right detail", "intro": "Use WH questions to ask about a person, thing, time, place, reason, or method.", "activities": [
+      { "id": "notes", "kind": "lesson-notes", "title": "Questions that help", "instructions": "Read the examples, then make one question about a work task.", "content": "What is the order reference? When is the meeting? Where is the document? Why is the request urgent? How will you send the file?" },
+      { "id": "grammar", "kind": "grammar", "title": "Ask a clear question", "instructions": "Choose the question that fits the situation.", "content": "Use what for information, when for time, where for place, why for a reason, and how for a method.", "questions": [ { "id": "d1g1", "prompt": "You need the meeting time. Which question fits?", "options": ["When is the meeting?", "Where is the meeting?", "Why is the meeting?"], "answer": 0 }, { "id": "d1g2", "prompt": "You need to know the method. Which question fits?", "options": ["How will you send the document?", "Who will you send the document?", "Where will you send the document?"], "answer": 0 } ] },
+      { "id": "vocabulary", "kind": "vocabulary", "title": "Useful request words", "instructions": "Read each word and example.", "content": "contact, department, request, reference, document" },
+      { "id": "dialogue", "kind": "dialogue", "title": "Finding the right contact", "instructions": "Practise both roles and change the details to make them your own.", "dialogue": [ { "speaker": "Mina", "text": "Who can answer this client request?" }, { "speaker": "Guide", "text": "The colleague who works in customer service can help." }, { "speaker": "Mina", "text": "How should I contact her?" }, { "speaker": "Guide", "text": "Send a short email with the details." } ], "patterns": ["Who can…?", "The colleague who…", "How should I…?", "Send a…"] }
+    ] },
+    { "id": "day-2", "shortTitle": "Identify clearly", "title": "Day 2 — Say exactly who or what you mean", "intro": "Use who for people and which or that for things to add an important identifying detail.", "activities": [
+      { "id": "daily", "kind": "daily-use", "title": "Combine two useful ideas", "instructions": "Read the message aloud, then make one about your own work or daily life.", "content": "The colleague who manages the folder can find the document that explains the procedure." },
+      { "id": "reading", "kind": "reading", "title": "A client request", "instructions": "Read the message exchange and find the important details.", "content": "Mina contacted the colleague who manages the finance folder. He found the document that contained the order reference and sent it before lunch.", "questions": [ { "id": "d2r1", "prompt": "Who did Mina contact?", "options": ["The colleague who manages the finance folder", "The delivery driver", "The client’s manager"], "answer": 0 }, { "id": "d2r2", "prompt": "What did the document contain?", "options": ["The order reference", "A new branch address", "The meeting time"], "answer": 0 } ] },
+      { "id": "listening", "kind": "listening", "title": "Who’s who in the office", "instructions": "Listen to the external workplace conversation, then answer the questions on the platform.", "content": "Listen for names, roles, and who can help Yuki." },
+      { "id": "detail-dialogue", "kind": "dialogue", "title": "A small office issue", "instructions": "Practise both roles.", "dialogue": [ { "speaker": "Arda", "text": "What is the issue in the meeting room?" }, { "speaker": "Guide", "text": "The equipment that we need is not working." }, { "speaker": "Arda", "text": "Who can check it?" }, { "speaker": "Guide", "text": "The technician who supports our branch can check it." } ], "patterns": ["What is…?", "The equipment that…", "Who can…?", "The technician who…"] }
+    ] },
+    { "id": "day-3", "shortTitle": "Put it to use", "title": "Day 3 — Write and say practical messages", "intro": "Use clear questions and identifying details in a useful request or update.", "activities": [
+      { "id": "writing", "kind": "writing", "title": "Write a useful request", "instructions": "Write 5–7 sentences about a request. Ask two WH questions and use two identifying details. This written work is for review.", "content": "Useful starters: What is…? Where can I find…? The person who… The document that…" },
+      { "id": "speaking", "kind": "speaking", "title": "Describe people and things", "instructions": "Say four short sentences aloud. Include one question, one person with who, one thing with that or which, and one practical reply." },
+      { "id": "final-dialogue", "kind": "dialogue", "title": "Preparing for a branch visit", "instructions": "Read both roles, then make the visit details your own.", "dialogue": [ { "speaker": "Elif", "text": "Where is the branch that we are visiting?" }, { "speaker": "Guide", "text": "It is near the city centre." }, { "speaker": "Elif", "text": "Who will meet us there?" }, { "speaker": "Guide", "text": "The manager who leads the local team." } ], "patterns": ["Where is the… that…?", "It is…", "Who will…?", "The manager who…"] }
+    ] }
+  ]
+}

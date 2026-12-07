@@ -6,6 +6,7 @@ import { november26Lesson } from './lib/lesson-2026-11-26.js';
 import { november29Lesson } from './lib/lesson-2026-11-29.js';
 import { december5Lesson } from './lib/lesson-2026-12-05.js';
 import { december6Lesson } from './lib/lesson-2026-12-06.js';
+import { december7Lesson } from './lib/lesson-2026-12-07.js';
 import './overrides.css';
 
 const tabs = [
@@ -101,7 +102,7 @@ function FinalTest({ section, progress, update }) { return <div className="secti
 export default function App() {
   const [index, setIndex] = useState({ lessons: [] }); const [lesson, setLesson] = useState(null); const [tab, setTab] = useState('notes'); const [progress, setProgress] = useState(freshProgress());
   useEffect(() => { fetch('./homeworks/index.json').then((response) => response.json()).then(setIndex).catch(() => setIndex({ lessons: [] })); }, []);
-  const chooseLesson = (item) => fetch(`./${item.path}`).then((response) => response.json()).then((data) => { const enhancement = lessonEnhancements[data.id] || november25Lesson[data.id] || november26Lesson[data.id] || november29Lesson[data.id] || december5Lesson[data.id] || december6Lesson[data.id]; const enhanced = enhancement ? { ...data, ...enhancement } : data; setLesson(enhanced); setProgress({ ...freshProgress(), ...loadBrowserProgress(storage, data.id) }); setTab('notes'); });
+  const chooseLesson = (item) => fetch(`./${item.path}`).then((response) => response.json()).then((data) => { const enhancement = lessonEnhancements[data.id] || november25Lesson[data.id] || november26Lesson[data.id] || november29Lesson[data.id] || december5Lesson[data.id] || december6Lesson[data.id] || december7Lesson[data.id]; const enhanced = enhancement ? { ...data, ...enhancement } : data; setLesson(enhanced); setProgress({ ...freshProgress(), ...loadBrowserProgress(storage, data.id) }); setTab('notes'); });
   useEffect(() => { if (index.lessons?.length) chooseLesson(index.lessons[0]); }, [index]);
   const update = (patch) => { const next = { ...progress, ...patch }; setProgress(next); if (lesson) saveBrowserProgress(storage, lesson.id, next); };
   const completeCount = useMemo(() => Object.keys(progress.answers).filter((key) => progress.answers[key]).length, [progress.answers]);

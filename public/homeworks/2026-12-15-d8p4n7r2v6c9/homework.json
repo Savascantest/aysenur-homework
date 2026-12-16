@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-15-d8p4n7r2v6c9",
+  "date": "2026-12-15",
+  "title": "Present Results and Ongoing Progress",
+  "subtitle": "A review pack for present perfect, time words, and clear past-time choices.",
+  "policyVersion": "aysenur-english-only-dialogue-revision@2",
+  "templateContractVersion": "aysenur-three-day-dialogue-practice@2",
+  "assessmentPolicyVersion": "aysenur-no-final-quiz@2",
+  "days": [
+    { "id": "day-1", "shortTitle": "Review the result", "title": "Day 1 — Connect past actions to now", "intro": "Review have/has + past participle for a present result, recent action, and experience until now.", "activities": [
+      { "id": "notes", "kind": "lesson-notes", "title": "Present results", "instructions": "Read the examples and use them as a self-review.", "content": "I have just sent the update. She has already checked the figures. Have you finished yet? Have you ever led a presentation?" },
+      { "id": "grammar", "kind": "grammar", "title": "Choose the natural update", "instructions": "Use the examples to review the form and the time clue.", "content": "Use have/has + past participle when a past action matters now or the exact time is not the focus.", "questions": [ { "id": "d1g1", "prompt": "Which update fits a result now?", "options": ["I have just sent the update.", "I have sent the update yesterday.", "I just have sent the update."], "answer": 0 }, { "id": "d1g2", "prompt": "Which question asks about experience until now?", "options": ["Have you ever led a presentation?", "Did you ever lead a presentation yesterday?", "Have you led a presentation last year?"], "answer": 0 } ] },
+      { "id": "vocabulary", "kind": "vocabulary", "title": "Words for progress", "instructions": "Read each word and example as a review.", "content": "achievement, challenge, opportunity, decision, improvement" },
+      { "id": "dialogue", "kind": "dialogue", "title": "A client update", "instructions": "Practise both roles if useful. There is no deadline.", "dialogue": [ { "speaker": "Mina", "text": "Have you sent the revised document yet?" }, { "speaker": "Guide", "text": "Yes, I have just sent it to the client." }, { "speaker": "Mina", "text": "Has the client replied?" }, { "speaker": "Guide", "text": "No, they have not replied yet." } ], "patterns": ["Have you… yet?", "I have just…", "Has…?", "They have not… yet."] }
+    ] },
+    { "id": "day-2", "shortTitle": "Choose the time view", "title": "Day 2 — Notice the time clue", "intro": "Compare present perfect, past simple, and present perfect continuous in realistic messages.", "activities": [
+      { "id": "daily", "kind": "daily-use", "title": "Three ways to talk about work", "instructions": "Read the three messages aloud and notice the change in focus.", "content": "I have finished the report. I finished it yesterday. I have been working on it all morning." },
+      { "id": "reading", "kind": "reading", "title": "A project update", "instructions": "Read the update and notice the time expressions.", "content": "The team has completed the first phase this month. Last Tuesday, they met the client and found a solution. Since the meeting, the support team has been testing it.", "questions": [ { "id": "d2r1", "prompt": "What has the team completed?", "options": ["The first phase", "The final report", "All testing"], "answer": 0 }, { "id": "d2r2", "prompt": "What has the support team been doing?", "options": ["Testing the solution", "Meeting the client", "Writing the first phase"], "answer": 0 } ] },
+      { "id": "listening", "kind": "listening", "title": "Four conversations", "instructions": "Listen to the external conversations, then use the platform questions as optional review.", "content": "Listen for a current impression after a job interview and other key details." },
+      { "id": "detail-dialogue", "kind": "dialogue", "title": "A busy workday", "instructions": "Practise both roles if useful.", "dialogue": [ { "speaker": "Arda", "text": "Why are you tired?" }, { "speaker": "Guide", "text": "I have been preparing the presentation all morning." }, { "speaker": "Arda", "text": "Have you finished it?" }, { "speaker": "Guide", "text": "Yes, I have already completed the main slides." } ], "patterns": ["I have been…", "all morning", "Have you…?", "I have already…"] }
+    ] },
+    { "id": "day-3", "shortTitle": "Use it your way", "title": "Day 3 — Independent review", "intro": "Use the forms in your own practical message if you would like more revision.", "activities": [
+      { "id": "writing", "kind": "writing", "title": "Write a progress update", "instructions": "Optional: write 5–7 sentences about a task or experience. This written work is for review only.", "content": "Useful starters: I have just… I have worked… for… I have known… since… I sent… last…" },
+      { "id": "speaking", "kind": "speaking", "title": "Say the difference", "instructions": "Optional: say three short messages aloud: a present result, a finished past event, and an activity continuing until now." },
+      { "id": "final-dialogue", "kind": "dialogue", "title": "Sharing experience", "instructions": "Practise both roles if useful. There is no deadline.", "dialogue": [ { "speaker": "Elif", "text": "Have you ever led a client presentation?" }, { "speaker": "Guide", "text": "Yes, I have led several presentations." }, { "speaker": "Elif", "text": "What did you do after the last presentation?" }, { "speaker": "Guide", "text": "I wrote a summary and sent it that afternoon." } ], "patterns": ["Have you ever…?", "I have…", "What did you…?", "I … that afternoon."] }
+    ] }
+  ]
+}

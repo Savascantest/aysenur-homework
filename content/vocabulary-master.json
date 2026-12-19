@@ -90,6 +90,16 @@
     { "lessonId": "2026-12-15-d8p4n7r2v6c9", "term": "solution", "translation": "solution" },
     { "lessonId": "2026-12-15-d8p4n7r2v6c9", "term": "milestone", "translation": "milestone" },
     { "lessonId": "2026-12-15-d8p4n7r2v6c9", "term": "confidence", "translation": "confidence" },
-    { "lessonId": "2026-12-15-d8p4n7r2v6c9", "term": "possibility", "translation": "possibility" }
+    { "lessonId": "2026-12-15-d8p4n7r2v6c9", "term": "possibility", "translation": "possibility" },
+    { "lessonId": "2026-12-19-q7m4p8r2v6c9", "term": "focus", "translation": "odak" },
+    { "lessonId": "2026-12-19-q7m4p8r2v6c9", "term": "effort", "translation": "çaba" },
+    { "lessonId": "2026-12-19-q7m4p8r2v6c9", "term": "workload", "translation": "iş yükü" },
+    { "lessonId": "2026-12-19-q7m4p8r2v6c9", "term": "routine", "translation": "rutin" },
+    { "lessonId": "2026-12-19-q7m4p8r2v6c9", "term": "duration", "translation": "süre" },
+    { "lessonId": "2026-12-19-q7m4p8r2v6c9", "term": "capacity", "translation": "kapasite" },
+    { "lessonId": "2026-12-19-q7m4p8r2v6c9", "term": "ongoing", "translation": "devam eden" },
+    { "lessonId": "2026-12-19-q7m4p8r2v6c9", "term": "progress", "translation": "ilerleme" },
+    { "lessonId": "2026-12-19-q7m4p8r2v6c9", "term": "status", "translation": "durum" },
+    { "lessonId": "2026-12-19-q7m4p8r2v6c9", "term": "delay", "translation": "gecikme" }
   ]
 }

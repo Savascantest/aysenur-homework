@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-19-q7m4p8r2v6c9",
+  "date": "2026-12-19",
+  "title": "Results, Time and Continuing Work",
+  "subtitle": "A practical revision pack for present perfect, past simple, and present perfect continuous.",
+  "policyVersion": "aysenur-english-only-dialogue-revision@2",
+  "templateContractVersion": "aysenur-three-day-dialogue-practice@2",
+  "assessmentPolicyVersion": "aysenur-no-final-quiz@2",
+  "days": [
+    { "id": "day-1", "shortTitle": "See the result", "title": "Day 1 — Connect a past action to now", "intro": "Review present perfect for results, recent actions, and experiences without a finished past-time detail.", "activities": [
+      { "id": "notes", "kind": "lesson-notes", "title": "A useful review", "instructions": "Read the examples, then use the platform practice.", "content": "I have sent the update. We have already solved the problem. Have you checked the figures yet?" },
+      { "id": "grammar", "kind": "grammar", "title": "Choose the natural update", "instructions": "Use the time clue and the message focus.", "content": "Use have/has + past participle when a past action matters now or the exact time is not the focus.", "questions": [ { "id": "d1g1", "prompt": "Which update fits a result now?", "options": ["I have just sent the revised plan.", "I have sent the revised plan yesterday.", "I just have sent the revised plan."], "answer": 0 }, { "id": "d1g2", "prompt": "Which question asks about experience until now?", "options": ["Have you ever managed a busy project?", "Did you ever manage a busy project yesterday?", "Have you managed a busy project last year?"], "answer": 0 } ] },
+      { "id": "vocabulary", "kind": "vocabulary", "title": "Words for steady work", "instructions": "Read each word and its example, then use the cards and cloze practice.", "content": "focus, effort, workload, routine, duration" },
+      { "id": "dialogue", "kind": "dialogue", "title": "A project update", "instructions": "Practise both roles after completing the interactive conversation.", "dialogue": [ { "speaker": "Mina", "text": "Have you sent the status update yet?" }, { "speaker": "Guide", "text": "Yes, I have just sent it." }, { "speaker": "Mina", "text": "When did you finish it?" }, { "speaker": "Guide", "text": "I finished it this morning." } ], "patterns": ["Have you… yet?", "I have just…", "When did you…?", "I … this morning."] }
+    ] },
+    { "id": "day-2", "shortTitle": "Follow the activity", "title": "Day 2 — Emphasise an activity up to now", "intro": "Use present perfect continuous for an activity that started in the past and is continuing, or for a recent activity with evidence now.", "activities": [
+      { "id": "daily", "kind": "daily-use", "title": "Result or activity?", "instructions": "Compare the focus in these practical messages.", "content": "I have completed the draft. I completed it yesterday. I have been working on it all morning." },
+      { "id": "reading", "kind": "reading", "title": "A busy launch week", "instructions": "Read the update for its main message and its details.", "content": "The team has completed key tasks, met the client last Wednesday, and has been preparing the launch materials since then.", "questions": [ { "id": "d2r1", "prompt": "What has the team completed?", "options": ["Key tasks for the launch", "The final launch event", "The whole year’s plan"], "answer": 0 }, { "id": "d2r2", "prompt": "What has the team been doing since the meeting?", "options": ["Preparing launch materials", "Moving to a new office", "Hiring a new client"], "answer": 0 } ] },
+      { "id": "listening", "kind": "listening", "title": "Meeting an old friend", "instructions": "Listen on the external page, then answer the platform questions.", "content": "Listen for how two friends describe finished past events, current situations, and time continuing to now." },
+      { "id": "detail-dialogue", "kind": "dialogue", "title": "A long morning", "instructions": "Practise both roles after completing the interactive conversation.", "dialogue": [ { "speaker": "Arda", "text": "Why are you tired?" }, { "speaker": "Guide", "text": "I have been preparing the client slides all morning." }, { "speaker": "Arda", "text": "Have you completed them?" }, { "speaker": "Guide", "text": "Yes, I have finished the main section." } ], "patterns": ["I have been…", "all morning", "Have you…?", "I have finished…"] }
+    ] },
+    { "id": "day-3", "shortTitle": "Use a clear update", "title": "Day 3 — Choose the message focus", "intro": "Use the forms in practical daily-life and work messages.", "activities": [
+      { "id": "writing", "kind": "writing", "title": "Write a practical update", "instructions": "Write 5–7 sentences about a real task, a routine, or a recent activity.", "content": "Include one present result, one finished-time past-simple event, and one activity that has been continuing." },
+      { "id": "speaking", "kind": "speaking", "title": "Say the difference", "instructions": "Say three short messages aloud: a result now, an event at a finished time, and an activity in progress until now." },
+      { "id": "final-dialogue", "kind": "dialogue", "title": "A clear handover", "instructions": "Practise both roles after completing the interactive conversation.", "dialogue": [ { "speaker": "Elif", "text": "What is the current status of the task?" }, { "speaker": "Guide", "text": "I have completed the research, and I have been writing the summary." }, { "speaker": "Elif", "text": "When did you speak to the client?" }, { "speaker": "Guide", "text": "I spoke to her on Tuesday." } ], "patterns": ["I have completed…", "I have been writing…", "When did you…?", "I spoke… on Tuesday."] }
+    ] }
+  ]
+}

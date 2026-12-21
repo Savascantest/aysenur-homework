@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-20-f6q2m8r4v9c7",
+  "date": "2026-12-20",
+  "title": "Clear Purpose and Useful Next Steps",
+  "subtitle": "A practical revision pack for purpose, gerunds, and to-infinitives in real messages.",
+  "policyVersion": "aysenur-english-only-dialogue-revision@2",
+  "templateContractVersion": "aysenur-three-day-dialogue-practice@2",
+  "assessmentPolicyVersion": "aysenur-no-final-quiz@2",
+  "days": [
+    { "id": "day-1", "shortTitle": "State the purpose", "title": "Day 1 — Say why something happens", "intro": "Use to + verb and for + noun or -ing in clear everyday and work messages.", "activities": [
+      { "id": "notes", "kind": "lesson-notes", "title": "Purpose in clear messages", "instructions": "Read the examples, then try the platform practice.", "content": "I called to confirm the appointment. This form is for new customers. This tool is for tracking tasks." },
+      { "id": "grammar", "kind": "grammar", "title": "Choose the natural message", "instructions": "Read the whole situation before choosing a reply.", "content": "Use to + verb for an action's purpose. Use for + noun or -ing for a thing's use or purpose.", "questions": [ { "id": "d1g1", "prompt": "Which reply explains why you called?", "options": ["I called to confirm the appointment.", "I called for confirm the appointment.", "I called for confirming the appointment."], "answer": 0 }, { "id": "d1g2", "prompt": "Which sentence describes what a guide is for?", "options": ["This guide is for new staff.", "This guide is to new staff.", "This guide is for help new staff."], "answer": 0 } ] },
+      { "id": "vocabulary", "kind": "vocabulary", "title": "Words for useful choices", "instructions": "Read each word and example, then use the cards and cloze practice.", "content": "purpose, instruction, device, method, preference" },
+      { "id": "dialogue", "kind": "dialogue", "title": "A quick request", "instructions": "Complete the interactive conversation, then practise both roles.", "dialogue": [ { "speaker": "Mina", "text": "Why did you call the supplier?" }, { "speaker": "Guide", "text": "I called to check the delivery time." }, { "speaker": "Mina", "text": "What is this tool for?" }, { "speaker": "Guide", "text": "It is for tracking customer requests." } ], "patterns": ["I called to…", "What is … for?", "It is for…", "for + -ing"] }
+    ] },
+    { "id": "day-2", "shortTitle": "Choose the next form", "title": "Day 2 — Follow common verbs naturally", "intro": "Use gerunds and to-infinitives after common verbs in practical situations.", "activities": [
+      { "id": "daily", "kind": "daily-use", "title": "Useful next steps", "instructions": "Compare these short work messages.", "content": "We suggest checking the details first. We plan to contact the client tomorrow. She enjoys learning new systems." },
+      { "id": "reading", "kind": "reading", "title": "A small office improvement", "instructions": "Read the update for its main message and details.", "content": "A team is testing a new device for tracking requests. They suggest keeping the old method during the trial and plan to review staff feedback next week.", "questions": [ { "id": "d2r1", "prompt": "What is the new device for?", "options": ["Tracking requests", "Replacing staff", "Planning a holiday"], "answer": 0 }, { "id": "d2r2", "prompt": "What does the team plan to review?", "options": ["Staff feedback", "A customer invoice", "The office location"], "answer": 0 } ] },
+      { "id": "listening", "kind": "listening", "title": "Making a decision", "instructions": "Listen to the external meeting, then answer the platform questions.", "content": "Listen for how colleagues explain a project decision and their preferred approach." },
+      { "id": "detail-dialogue", "kind": "dialogue", "title": "A helpful suggestion", "instructions": "Complete the interactive conversation, then practise both roles.", "dialogue": [ { "speaker": "Arda", "text": "What do you suggest doing first?" }, { "speaker": "Guide", "text": "I suggest checking the instructions." }, { "speaker": "Arda", "text": "What do we need to do next?" }, { "speaker": "Guide", "text": "We need to contact the customer." } ], "patterns": ["I suggest …ing", "We need to…", "check the instructions", "contact the customer"] }
+    ] },
+    { "id": "day-3", "shortTitle": "Use it clearly", "title": "Day 3 — Write a practical message", "intro": "Use purpose and common verb patterns in a useful daily-life or work update.", "activities": [
+      { "id": "writing", "kind": "writing", "title": "Write a useful update", "instructions": "Write 5–7 sentences about a task, a plan, or a helpful tool.", "content": "Include one purpose with to, one purpose with for, one verb + -ing sentence, and one verb + to-infinitive sentence." },
+      { "id": "speaking", "kind": "speaking", "title": "Explain your next step", "instructions": "Say a short message aloud about why you are doing something, what a tool is for, and what you plan to do next." },
+      { "id": "final-dialogue", "kind": "dialogue", "title": "Planning a simple change", "instructions": "Complete the interactive conversation, then practise both roles.", "dialogue": [ { "speaker": "Elif", "text": "What is the purpose of the new form?" }, { "speaker": "Guide", "text": "It is for collecting customer feedback." }, { "speaker": "Elif", "text": "What do you plan to do after the trial?" }, { "speaker": "Guide", "text": "We plan to review the results." } ], "patterns": ["The purpose is to…", "It is for…", "We plan to…", "review the results"] }
+    ] }
+  ]
+}

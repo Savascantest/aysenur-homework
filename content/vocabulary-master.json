@@ -100,6 +100,16 @@
     { "lessonId": "2026-12-19-q7m4p8r2v6c9", "term": "ongoing", "translation": "devam eden" },
     { "lessonId": "2026-12-19-q7m4p8r2v6c9", "term": "progress", "translation": "ilerleme" },
     { "lessonId": "2026-12-19-q7m4p8r2v6c9", "term": "status", "translation": "durum" },
-    { "lessonId": "2026-12-19-q7m4p8r2v6c9", "term": "delay", "translation": "gecikme" }
+    { "lessonId": "2026-12-19-q7m4p8r2v6c9", "term": "delay", "translation": "gecikme" },
+    { "lessonId": "2026-12-20-f6q2m8r4v9c7", "term": "purpose", "translation": "amaç" },
+    { "lessonId": "2026-12-20-f6q2m8r4v9c7", "term": "instruction", "translation": "talimat" },
+    { "lessonId": "2026-12-20-f6q2m8r4v9c7", "term": "device", "translation": "cihaz" },
+    { "lessonId": "2026-12-20-f6q2m8r4v9c7", "term": "method", "translation": "yöntem" },
+    { "lessonId": "2026-12-20-f6q2m8r4v9c7", "term": "preference", "translation": "tercih" },
+    { "lessonId": "2026-12-20-f6q2m8r4v9c7", "term": "habit", "translation": "alışkanlık" },
+    { "lessonId": "2026-12-20-f6q2m8r4v9c7", "term": "feature", "translation": "özellik" },
+    { "lessonId": "2026-12-20-f6q2m8r4v9c7", "term": "tool", "translation": "araç" },
+    { "lessonId": "2026-12-20-f6q2m8r4v9c7", "term": "approach", "translation": "yaklaşım" },
+    { "lessonId": "2026-12-20-f6q2m8r4v9c7", "term": "benefit", "translation": "fayda" }
   ]
 }

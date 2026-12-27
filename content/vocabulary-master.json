@@ -110,6 +110,16 @@
     { "lessonId": "2026-12-20-f6q2m8r4v9c7", "term": "feature", "translation": "özellik" },
     { "lessonId": "2026-12-20-f6q2m8r4v9c7", "term": "tool", "translation": "araç" },
     { "lessonId": "2026-12-20-f6q2m8r4v9c7", "term": "approach", "translation": "yaklaşım" },
-    { "lessonId": "2026-12-20-f6q2m8r4v9c7", "term": "benefit", "translation": "fayda" }
+    { "lessonId": "2026-12-20-f6q2m8r4v9c7", "term": "benefit", "translation": "fayda" },
+    { "lessonId": "2026-12-27-b7k4m2r8v6c9", "term": "backup", "translation": "yedek" },
+    { "lessonId": "2026-12-27-b7k4m2r8v6c9", "term": "notify", "translation": "bildirmek" },
+    { "lessonId": "2026-12-27-b7k4m2r8v6c9", "term": "venue", "translation": "mekân" },
+    { "lessonId": "2026-12-27-b7k4m2r8v6c9", "term": "attendee", "translation": "katılımcı" },
+    { "lessonId": "2026-12-27-b7k4m2r8v6c9", "term": "weatherproof", "translation": "hava koşullarına dayanıklı" },
+    { "lessonId": "2026-12-27-b7k4m2r8v6c9", "term": "transport", "translation": "ulaşım" },
+    { "lessonId": "2026-12-27-b7k4m2r8v6c9", "term": "estimate", "translation": "tahmin" },
+    { "lessonId": "2026-12-27-b7k4m2r8v6c9", "term": "arrangement", "translation": "düzenleme" },
+    { "lessonId": "2026-12-27-b7k4m2r8v6c9", "term": "registration", "translation": "kayıt" },
+    { "lessonId": "2026-12-27-b7k4m2r8v6c9", "term": "contingency", "translation": "beklenmedik durum planı" }
   ]
 }

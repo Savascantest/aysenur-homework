@@ -120,6 +120,16 @@
     { "lessonId": "2026-12-27-b7k4m2r8v6c9", "term": "estimate", "translation": "tahmin" },
     { "lessonId": "2026-12-27-b7k4m2r8v6c9", "term": "arrangement", "translation": "düzenleme" },
     { "lessonId": "2026-12-27-b7k4m2r8v6c9", "term": "registration", "translation": "kayıt" },
-    { "lessonId": "2026-12-27-b7k4m2r8v6c9", "term": "contingency", "translation": "beklenmedik durum planı" }
+    { "lessonId": "2026-12-27-b7k4m2r8v6c9", "term": "contingency", "translation": "beklenmedik durum planı" },
+    { "lessonId": "2026-12-30-h6m3q8r4v2c9", "term": "badge", "translation": "yaka kartı" },
+    { "lessonId": "2026-12-30-h6m3q8r4v2c9", "term": "platform", "translation": "peron" },
+    { "lessonId": "2026-12-30-h6m3q8r4v2c9", "term": "queue", "translation": "kuyruk" },
+    { "lessonId": "2026-12-30-h6m3q8r4v2c9", "term": "route", "translation": "güzergâh" },
+    { "lessonId": "2026-12-30-h6m3q8r4v2c9", "term": "passenger", "translation": "yolcu" },
+    { "lessonId": "2026-12-30-h6m3q8r4v2c9", "term": "envelope", "translation": "zarf" },
+    { "lessonId": "2026-12-30-h6m3q8r4v2c9", "term": "attachment", "translation": "ek" },
+    { "lessonId": "2026-12-30-h6m3q8r4v2c9", "term": "recipient", "translation": "alıcı" },
+    { "lessonId": "2026-12-30-h6m3q8r4v2c9", "term": "conversation", "translation": "sohbet" },
+    { "lessonId": "2026-12-30-h6m3q8r4v2c9", "term": "viewpoint", "translation": "bakış açısı" }
   ]
 }
